@@ -1,0 +1,22 @@
+[
+  { "Name": "Alloy Forgery", "Filename": "alloy-forgery-2.1.2+1.20.jar" },
+  { "Name": "Architectury API", "Filename": "architectury-9.2.14-fabric.jar" },
+  { "Name": "Artifacts", "Filename": "artifacts-fabric-9.5.17.jar" },
+  { "Name": "Better Combat", "Filename": "bettercombat-fabric-1.9.0+1.20.1.jar" },
+  { "Name": "Carry On", "Filename": "carryon-fabric-1.20.1-2.1.2.7.jar" },
+  { "Name": "Cloth Config", "Filename": "cloth-config-11.1.136-fabric.jar" },
+  { "Name": "Dungeons Arise", "Filename": "DungeonsArise-1.20.1-2.1.57-fabric-release.jar" },
+  { "Name": "Fabric API", "Filename": "fabric-api-0.92.7+1.20.1.jar" },
+  { "Name": "Falling Tree", "Filename": "FallingTree-1.20.1-4.3.4.jar" },
+  { "Name": "FerriteCore", "Filename": "ferritecore-6.0.1-fabric.jar" },
+  { "Name": "GeckoLib", "Filename": "geckolib-fabric-1.20.1-4.8.3.jar" },
+  { "Name": "Lithium", "Filename": "lithium-fabric-mc1.20.1-0.11.4.jar" },
+  { "Name": "Lootr", "Filename": "lootr-fabric-1.20-0.7.35.86.jar" },
+  { "Name": "Multiworld", "Filename": "Multiworld-Fabric-bundle.jar" },
+  { "Name": "Mythic Metals", "Filename": "mythicmetals-0.19.11+1.20.1.jar" },
+  { "Name": "Naturalist", "Filename": "naturalist-fabric-4.0.3-1.20.1.jar" },
+  { "Name": "oωo Lib", "Filename": "owo-lib-0.11.2+1.20.jar" },
+  { "Name": "Player Animation Lib", "Filename": "player-animation-lib-fabric-1.0.2-rc1+1.20.jar" },
+  { "Name": "Structory", "Filename": "Structory_1.20.x_v1.3.5.jar" },
+  { "Name": "Trinkets", "Filename": "trinkets-3.7.2.jar" }
+]
